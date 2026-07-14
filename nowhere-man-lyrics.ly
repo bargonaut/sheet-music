@@ -238,21 +238,38 @@ vocalRhythmGuide = \relative c'' {
   r1 |
   
   % M49: "Doesn't have a" 
-  b4 b b b |
+  b1 |
   % M50: "point of view." 
-  b4 b b2 |
+  b1 |
   % M51: "Knows not where he's" 
-  b4 b b b |
+  b1 |
   % M52: "going to." 
-  b4 b b2 |
+  b1 |
   % M53: "Isn't he a bit" 
-  b4 b b b |
+  b1 |
   % M54: "like you and" 
-  b4 b b r4 |
+  b1 |
   % M55: "me?" 
   b1 |
   
-  % M56: Transition bar at end of Verse 3
+  % M56: EXACT REPETITION OF M16 (Beats 1-2 rest, Beats 3-4 "Nowhere")
+  r2 b4 b |
+  % M57: EXACT REPETITION OF M17 (Beat 1-2 "man", Beat 3 "please", Beat 4 rest)
+  b2 b4 r4 |
+  % M58: EXACT REPETITION OF M18 (Beats 1-2 "listen", Beats 3-4 "You don't know")
+  b4 b b8 b b4 |
+  % M59: EXACT REPETITION OF M19 (Beat 1 rest, Beat 2 "what you're")
+  r4 b4 b2 |
+  % M60: EXACT REPETITION OF M20 (Beats 1-2 "missing", Beats 3-4 "Nowhere man")
+  b4 b b4 b |
+  % M61: EXACT REPETITION OF M21 (Beats 1-3.5 rest, Beat 4.5 "the")
+  r2. r8 b8 |
+  % M62: EXACT REPETITION OF M22 (Beats 1-3 "w-o-o-orld", Beat 4 rest, Beat 4.5 "is")
+  b2. r8 b8 |
+  % M63: EXACT REPETITION OF M23 (Beats 1-4 "at your command")
+  b4 b b2 |
+  
+  % M64: Transition measure at end of Chorus 3
   r1 |
 }
 
@@ -378,6 +395,30 @@ words = \lyricmode {
   "like you and"
   % M55
   "me?"
+  
+  % M56 beat 3 (Excellently duplicated from M16)
+  No -- where
+  % M57 b3
+  man, please
+  % M58 b1
+  lis -- ten.
+  % M58 b3
+  You don't know
+  % M59 b2
+  what you're
+  % M60 b1
+  mis -- sing,
+  % M60 b3
+  Nowhere man,
+  
+  % M61 b4&
+  the
+  % M62
+  w-o-o-orld
+  % M62 b4&
+  is
+  % M63
+  at your command.
 }
 
 % -------------------------------------------------------------
