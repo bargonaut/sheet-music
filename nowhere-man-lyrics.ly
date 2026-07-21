@@ -473,13 +473,13 @@ words = \lyricmode {
   % M75
   no -- where plans for
   % M76
-  n -- o -- body ___
+  no -- bo -- dy
   % M77
-  Ma-king all his
+  Ma -- king all his
   % M78
   no -- where plans for
   % M79
-  n -- o -- body
+  no -- bo -- dy
 }
 
 % -------------------------------------------------------------
