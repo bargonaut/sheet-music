@@ -26,16 +26,16 @@ strumVerse = \relative c'' {
 }
 
 strumChorus = \relative c'' {
-  b4 b8 b r8 b8 b8 b8 | % Chorus Pattern: Q, E-E, E-Rest, E-E-E
+  b4 b8 b8 ~ b8 b8 b8 b8 | % Chorus Pattern: Q, E-E(tied to 3), E-E-E-E
 }
 
 guitarStrumming = {
   \global
   \improvisationOn
   
-  % --- Measure 1: Verse 1 ---
+  % --- Measure 1: Intro ---
   \bar "||"
-  \mark \markup { \box \bold "Verse 1" }
+  \mark \markup { \box \bold "Intro" }
   R1 | R1 | R1 | 
   r2. r8 b8 ~ | % Measure 4: Silent until the final eighth note, tied over
   
@@ -44,6 +44,9 @@ guitarStrumming = {
   \strumVerse % 7: D
   \strumVerse % 8: D
   
+  % --- Measure 9: Verse 1 ---
+  \bar "||"
+  \mark \markup { \box \bold "Verse 1" }
   \strumVerse % 9: D
   \strumVerse % 10: A
   \strumVerse % 11: G
@@ -217,60 +220,94 @@ vocalRhythmGuide = \relative c'' {
   % M39: "all?"
   b1 |
   
-  % M40: Beats 1-2 rest, Beat 3 "Nowhere Man"
+  % M40: Beats 1-2 rest, Beats 3-4 "Nowhere Man"
   r2 b4 b |
-  % M41: Beats 1-3 rest, Beat 4 "don't"
-  r2. b4 |
-  % M42: Beats 1-4 "worry. Take your time,"
-  b4 b8 b b4 r4 |
-  % M43: Beats 1-3 rest, Beat 4 "don't"
-  r2. b4 |
-  % M44: Beats 1-4 "hurry. Leave it all"
-  b4 b8 b b4 r4 |
-  % M45: Beats 1-3 rest, Beat 4 "till"
-  r2. b4 |
-  % M46: Beats 1-4 "somebody else lends"
-  b4 b8 b b4 b |
-  % M47: Beats 1-4 "you a hand."
-  b4 b b2 |
+  % M41: Beat 1 "don't", Beats 2-4 rest
+  b4 r2. |
+  % M42: "worry. Take your time,"
+  b4 b b b |
+  % M43: Beat 1 "don't", Beats 2-4 rest
+  b4 r2. |
+  % M44: "hurry. Leave it all"
+  b4 b b b |
+  % M45: Beat 1 "till", Beats 2-4 rest
+  b4 r2. |
+  % M46: "somebody else lends"
+  b4 b8 b b4 b4 |
+  % M47: "you a hand."
+  b4 b4 b2 |
   
-  % M48: Transition measure at end of Chorus 2
+  % M48: Full measure rest before Verse 3
   r1 |
   
-  % M49: "Doesn't have a" 
-  b1 |
-  % M50: "point of view." 
-  b1 |
-  % M51: "Knows not where he's" 
-  b1 |
-  % M52: "going to." 
-  b1 |
-  % M53: "Isn't he a bit" 
-  b1 |
-  % M54: "like you and" 
-  b1 |
-  % M55: "me?" 
+  % M49: "Doesn't have a"
+  b4 b b b |
+  % M50: "point of view."
+  b4 b b2 |
+  % M51: "Knows not where he's"
+  b4 b b b |
+  % M52: "going to."
+  b4 b b2 |
+  % M53: "Isn't he a bit"
+  b4 b b b |
+  % M54: "like you and"
+  b4 b b r4 |
+  % M55: "me?"
   b1 |
   
-  % M56: EXACT REPETITION OF M16 (Beats 1-2 rest, Beats 3-4 "Nowhere")
+  % M56: Beats 1-2 rest, Beats 3-4 "No-where man"
   r2 b4 b |
-  % M57: EXACT REPETITION OF M17 (Beat 1-2 "man", Beat 3 "please", Beat 4 rest)
-  b2 b4 r4 |
-  % M58: EXACT REPETITION OF M18 (Beats 1-2 "listen", Beats 3-4 "You don't know")
-  b4 b b8 b b4 |
-  % M59: EXACT REPETITION OF M19 (Beat 1 rest, Beat 2 "what you're")
+  % M57: Beat 1-2 "please", Beat 3-4 rest
+  b2 r2 |
+  % M58: Beat 1 "listen.", Beat 2 rest, Beats 3-4 "You don't know"
+  b4 r4 b8 b b4 |
+  % M59: Beat 1 rest, Beats 2-3 "what you're", Beat 4 rest
   r4 b4 b2 |
-  % M60: EXACT REPETITION OF M20 (Beats 1-2 "missing", Beats 3-4 "Nowhere man")
+  % M60: Beats 1-2 "mis-sing,", Beats 3-4 "Nowhere man,"
   b4 b b4 b |
-  % M61: EXACT REPETITION OF M21 (Beats 1-3.5 rest, Beat 4.5 "the")
+  % M61: Beats 1-3.5 rest, Beat 4.5 "the"
   r2. r8 b8 |
-  % M62: EXACT REPETITION OF M22 (Beats 1-3 "w-o-o-orld", Beat 4 rest, Beat 4.5 "is")
+  % M62: Beats 1-3 "w-o-o-orld", Beat 4 rest, Beat 4.5 "is"
   b2. r8 b8 |
-  % M63: EXACT REPETITION OF M23 (Beats 1-4 "at your command")
+  % M63: Beats 1-4 "at your command."
   b4 b b2 |
   
   % M64: Transition measure at end of Chorus 3
   r1 |
+
+  % M65: "He's a real ___" (3 notes + tie)
+  b4 b b2 ~ |
+  % M66: "no-o-whe-ere man"
+  b4 b b b |
+  % M67: "Sit -- ting in his" (4 notes)
+  b4 b b b |
+  % M68: "no -- whe -- ere land"
+  b4 b b b |
+  % M69: "Ma-king all his" (4 notes)
+  b4 b b b |
+  % M70: "no -- where plans for" (4 notes)
+  b4 b b b |
+  % M71: "n -- o -- body" (3 notes)
+  b4 b b2 |
+  % M72: Instrumental transition bars before Outro chorus repeats
+  r4 r r r |
+
+  % M73: "Ma-king all his" (4 notes)
+  b4 b b b |
+  % M75: "no -- where plans for" (4 notes)
+  b4 b b b |
+  % M76: "n -- o -- body" (3 notes)
+  b4 b b2 |
+
+  % M76
+  r1 |
+ % M77: "Ma-king all his" (4 notes)
+  b4 b b b |
+  % M78: "no -- where plans for" (4 notes)
+  b4 b b b |
+  % M79: "n -- o -- body" (3 notes)
+  b4 b b2 |
+
 }
 
 % -------------------------------------------------------------
@@ -362,63 +399,87 @@ words = \lyricmode {
   No -- where Man can you see me at all?
   
   % M40 b3
-  Nowhere Man
-  % M41 b4
+  __ Nowhere Man
+  % M41
   don't
   % M42
   worry. Take your time,
-  % M43 b4
+  % M43
   don't
   % M44
   hurry. Leave it all
-  % M45 b4
-  till
+  % M45
+  till ___
   % M46
-  some -- body else lends
+  some-bo-dy else lends ___
   % M47
-  you a hand.
-  
-  % M48
-  _1 
+  you a hand. ___
   
   % M49
-  "Doesn't have a"
+  Doesn't have a
   % M50
-  "point of view."
+  point of view.
   % M51
-  "Knows not where he's"
+  Knows not where he's
   % M52
-  "going to."
+  go -- ing to.
   % M53
-  "Isn't he a bit"
+  Isn't he a bit
   % M54
-  "like you and"
+  like you and
   % M55
-  "me?"
+  me?
   
-  % M56 beat 3 (Excellently duplicated from M16)
-  No -- where
+  % M56 beat 3
+  __ No-where man,
   % M57 b3
-  man, please
+  __ please __
   % M58 b1
-  lis -- ten.
+  listen.
   % M58 b3
-  You don't know
+  __ You don't know
   % M59 b2
-  what you're
+  __ what you're
   % M60 b1
   mis -- sing,
   % M60 b3
-  Nowhere man,
+  __ Nowhere man,
   
   % M61 b4&
-  the
+  __ the
   % M62
   w-o-o-orld
   % M62 b4&
   is
   % M63
   at your command.
+
+  % M65
+  He's a real ___
+  % M66
+  no-o-whe-ere man ___
+  % M67
+  Sit -- ting in his
+  % M68
+  no -- whe -- ere land
+  % M69
+  Ma -- king all his
+  % M70
+  no -- where plans for
+  % M71
+  no -- o -- body
+  % M74
+  Ma -- king all his
+  % M75
+  no -- where plans for
+  % M76
+  n -- o -- body ___
+  % M77
+  Ma-king all his
+  % M78
+  no -- where plans for
+  % M79
+  n -- o -- body
 }
 
 % -------------------------------------------------------------
